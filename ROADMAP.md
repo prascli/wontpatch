@@ -10,4 +10,3 @@
 - Custom resources whose CRDs mark fields immutable with CEL rules like `self == oldSelf`, read from the CRD in OLD
 - A GitHub Action that renders both sides of a pull request and comments the findings
 - Bare Pods
-- Defaults of removed in-tree volume types (rbd, scaleIO, azureDisk)
